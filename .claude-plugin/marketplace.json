@@ -55,6 +55,11 @@
       "name": "playwright",
       "source": "./plugins/playwright",
       "description": "Playwright end-to-end testing — role/test-id locators, web-first assertions, no sleeps, fixtures, isolation; CI with app/service startup, retries and traces, sharding, GPU-less and display-less runners; testing canvas apps via state and DOM overlays, selective screenshots and WebGPU degradation. Depends on `core` and `typescript`."
+    },
+    {
+      "name": "swift",
+      "source": "./plugins/swift",
+      "description": "Swift skills — language style (value types, optionals, enums, typed errors, access control), Swift 6 strict concurrency, portable SwiftPM packages that build on Windows and Apple platforms with a C interface for other runtimes, SwiftUI state and view patterns with Apple Pencil input, and Swift Testing. Depends on `core`."
     }
   ]
 }
